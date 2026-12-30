@@ -1,0 +1,24 @@
+{
+  "Ramsey": {
+    "sha256": "2ce46c17ea4f220bf4c0c9cc6773a4b4934fc66fc0d306709b168a0fcaf9ef8d",
+    "declarations": {
+      "graphRamsey": "noncomputable def graphRamsey {α β : Type*} [Fintype α] [Fintype β]\n    (G : SimpleGraph α) (H : SimpleGraph β) : ℕ :=\n  sInf { n : ℕ | ∀ (C : SimpleGraph (Fin n)), G.IsContained C ∨ H.IsContained Cᶜ }",
+      "IsRamseySizeLinear": "def IsRamseySizeLinear {α : Type*} [Fintype α] (G : SimpleGraph α) : Prop :=\n  ∃ c > (0 : ℝ), ∀ (n : ℕ) (H : SimpleGraph (Fin n)) [DecidableRel H.Adj],\n    (∀ v, 0 < H.degree v) →\n    (graphRamsey G H : ℝ) ≤ c * H.edgeSet.ncard"
+    }
+  },
+  "Hypercube": {
+    "sha256": "5d9792ae1719fc470c9d6fe8d3994f848078baf4e6a96945f321564a734e8177",
+    "declarations": {
+      "hypercube": "def hypercube (n : ℕ) : SimpleGraph (Fin n → Bool) where\n  Adj u v := #{i | u i ≠ v i} = 1\n  symm.symm _ _ := by simp [eq_comm]\n  loopless.irrefl _ := by simp"
+    }
+  },
+  "567": {
+    "sha256": "440868eec434a4fc2a72ea5db3a3b851c1f9eed872941ddd410b8fefb2101fe3",
+    "declarations": {
+      "Q3": "abbrev Q3 : SimpleGraph (Fin 3 → Bool) := hypercube 3",
+      "K33": "def K33 : SimpleGraph (Fin 3 ⊕ Fin 3) := completeBipartiteGraph (Fin 3) (Fin 3)",
+      "erdos_567.parts.i": "theorem erdos_567.parts.i : IsRamseySizeLinear Q3",
+      "erdos_567.parts.ii": "theorem erdos_567.parts.ii : IsRamseySizeLinear K33"
+    }
+  }
+}

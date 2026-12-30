@@ -1,0 +1,9 @@
+{
+  "constants": {
+    "brown": "49",
+    "count": "1099",
+    "norm": "21"
+  },
+  "script": "verify.py",
+  "script_sha256": "cbfd3c723b21abec6a2fa4b0b83cdf0e2c240f68f3da91ef3c5133fe3e1dc184"
+}

@@ -1,0 +1,8 @@
+{
+  "constants": {
+    "points": "156",
+    "tests": "70"
+  },
+  "script": "verify.py",
+  "script_sha256": "bd3357d5168a3ecc044c39cf36c03a75f346b75083985f43d63fbf0684a48e39"
+}

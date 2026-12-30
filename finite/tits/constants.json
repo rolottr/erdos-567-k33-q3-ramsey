@@ -1,0 +1,8 @@
+{
+  "constants": {
+    "large": "512",
+    "small": "8"
+  },
+  "script": "verify.py",
+  "script_sha256": "0a31e957fa8af5058fe117575f6a86d2c399c9c8f366a92b79651676af2cf574"
+}

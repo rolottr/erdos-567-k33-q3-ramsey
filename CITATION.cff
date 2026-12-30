@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software when using its Lean proofs or finite checks."
+title: "Erdős problem 567: Ramsey size linearity for the cube and K₃,₃"
+type: software
+authors:
+  - family-names: Martini
+    given-names: Nicolas Fernando
+    email: nmartini.dev@gmail.com
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/rolottr/erdos-567-k33-q3-ramsey"
